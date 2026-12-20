@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f864ecf7-a57b-427d-8744-436c2d9f84d4" version="1">
+  <Properties>
+    <Name>Civ6 Fair MP Advisor (UI)</Name>
+    <Teaser>Read-only, local player advisor for network games.</Teaser>
+    <Description>Exports your own empire and current sight to the local Lua.log. Enable only with your lobby's agreement. No FireTuner or gameplay actions.</Description>
+    <Authors>Local civ6-fair-mcp extension</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <InGameActions>
+    <AddUserInterfaces id="Civ6FairMP_InGame">
+      <Properties><Context>InGame</Context></Properties>
+      <File>Civ6FairMP.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+  <Files>
+    <File>Civ6FairMP.xml</File>
+    <File>Civ6FairMP.lua</File>
+  </Files>
+</Mod>
